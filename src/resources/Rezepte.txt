@@ -1,0 +1,2 @@
+MA: Diese Datei dient lediglich dazu die Funktion read_Recipes_From_File in RecipeBook zu testen
+Martini James B;Gin;6;Wodka;2;Noilly Prat;1;Schuetteln;10;
